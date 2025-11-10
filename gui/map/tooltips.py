@@ -357,6 +357,13 @@ def createHexToolTip(
             toolTip += '</ul>'
     toolTip += '</ul>'
 
+    # Generate link to T5 World Builder
+    toolTip += '<br>'
+    toolTip += '<ul style="list-style-type:none; margin-left:0px; -qt-list-indent:0">'
+    from t5_world_builder import T5WorldBuilder
+    toolTip += f'<li><a href="{T5WorldBuilder(world).generateURL()}">Generate world</a></li>'
+    toolTip += '</ul>'
+
     sector = universe.sectorBySectorIndex(
         milieu=milieu,
         index=hex.sectorIndex())
